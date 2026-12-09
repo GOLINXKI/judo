@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grappling Space | Fundamentos</title>
+
+    <link rel="stylesheet" href="fundamentos.css">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="navbar">
+
+        <div class="navbar-logo">
+
+            <div class="navbar-titulo">
+
+                <h1>Grappling Space</h1>
+                <span>Fundamentos</span>
+
+            </div>
+
+        </div>
+
+        <a href="area_luta.html" class="voltar" id="botao-voltar">
+            <button>            <span>←</span>
+            Área de Luta</button>
+
+
+        </a>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="container">
+
+        <!-- SELEÇÃO DE MODALIDADE -->
+
+        <section class="selecao-modalidade">
+
+            <div class="botoes-modalidade">
+
+                <button
+                    class="modalidade ativa"
+                    id="jiu-jitsu"
+                    onclick="selecionarModalidade('jiu-jitsu')"
+                    aria-pressed="true">
+
+                    Jiu-Jitsu
+
+                </button>
+
+                <button
+                    class="modalidade"
+                    id="judo"
+                    onclick="selecionarModalidade('judo')"
+                    aria-pressed="false">
+
+                    Judô
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TÍTULO -->
+
+        <section class="titulo-secao">
+
+            <h2 id="titulo-fundamentos">
+
+                Fundamentos do Jiu-Jitsu
+
+            </h2>
+
+            <p>
+
+                Conheça os princípios essenciais da modalidade.
+
+            </p>
+
+            <span id="contador-fundamentos"></span>
+
+        </section>
+
+
+        <!-- LISTA DE FUNDAMENTOS -->
+
+        <section
+            class="lista-fundamentos"
+            id="lista-fundamentos">
+
+        </section>
+
+
+        <!-- REFERÊNCIAS -->
+
+        <section class="referencias">
+
+            <div class="referencias-titulo">
+
+                <div class="icone-fundamento">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true">
+
+                        <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/>
+                        <path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20"/>
+                        <path d="M8 7h8"/>
+                        <path d="M8 10h6"/>
+
+                    </svg>
+
+                </div>
+
+                <div>
+
+                    <h3>Referências e materiais complementares</h3>
+
+                    <p>
+                        Amplie seus conhecimentos consultando fontes reconhecidas.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="referencia-informacoes">
+
+                <h4 id="nome-referencia">
+
+                    International Brazilian Jiu-Jitsu Federation
+
+                </h4>
+
+                <p id="descricao-referencia">
+
+                    Informações institucionais e esportivas sobre o Jiu-Jitsu.
+
+                </p>
+
+            </div>
+
+            <a
+                href="https://ibjjf.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="link-referencia"
+                class="botao-referencia">
+
+                Acessar a IBJJF ↗
+
+            </a>
+
+        </section>
+
+
+        <p class="observacao">
+
+            Conteúdo educativo e complementar às aulas presenciais.
+            O aprendizado prático deve ser acompanhado por um
+            professor qualificado.
+
+        </p>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        Grappling Space | Fundamentos
+
+    </footer>
+
+
+    <script src="fundamentos.js"></script>
+
+</body>
+
+</html>

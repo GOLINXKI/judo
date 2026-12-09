@@ -1,0 +1,683 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --vinho: #8B2635;
+    --vinho-escuro: #681B28;
+    --grafite: #2E3532;
+    --cinza-claro: #E0E2DB;
+    --preto: #2E3532;
+    --branco: #FFFFFF;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--grafite);
+    color: var(--branco);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #C98893;
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 105px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    background-color: var(--vinho);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.navbar-titulo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.navbar-titulo h1 {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.navbar-titulo span {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.voltar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: var(--branco);
+    text-decoration: none;
+
+    font-size: 17px;
+
+    padding: 12px 16px;
+    border-radius: 8px;
+
+    transition: 0.25s;
+}
+
+.voltar:hover {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+.voltar span {
+    font-size: 24px;
+}
+
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+.container {
+    width: 88%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+    padding: 65px 0;
+}
+
+
+/* =================================
+   SELEÇÃO DE MODALIDADE
+================================= */
+
+.selecao-modalidade {
+    margin: 25px 0 65px;
+}
+
+.botoes-modalidade {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+}
+
+.modalidade {
+    width: 280px;
+    height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: transparent;
+
+    border: 1px solid var(--branco);
+    border-radius: 12px;
+
+    color: var(--branco);
+
+    font-size: 20px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.modalidade:hover {
+    border-color: var(--vinho);
+    background-color: rgba(139, 38, 53, 0.15);
+}
+
+.modalidade.ativa {
+    background-color: var(--vinho);
+    border-color: var(--vinho);
+
+    box-shadow: 0 5px 18px rgba(255, 255, 255, 0.15);
+}
+
+
+/* =================================
+   TÍTULO DA PÁGINA
+================================= */
+
+.titulo-secao {
+    margin-bottom: 30px;
+}
+
+.titulo-secao h2 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.titulo-secao p {
+    font-size: 16px;
+    color: #E0E2DB;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.titulo-secao span {
+    font-size: 13px;
+    color: #C6CAC5;
+}
+
+
+/* =================================
+   LISTA DE REGRAS
+================================= */
+
+.lista-regras {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.item-regra {
+    width: 100%;
+}
+
+
+/* =================================
+   CABEÇALHO DA REGRA
+================================= */
+
+.cabecalho-regra {
+    width: 100%;
+    min-height: 85px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 18px 25px;
+
+    background-color: var(--cinza-claro);
+
+    border: 1px solid transparent;
+    border-radius: 12px;
+
+    color: var(--grafite);
+
+    text-align: left;
+
+    cursor: pointer;
+    list-style: none;
+
+    transition: 0.25s;
+}
+
+.cabecalho-regra::-webkit-details-marker {
+    display: none;
+}
+
+.cabecalho-regra:hover {
+    background-color: var(--branco);
+    border-color: var(--vinho);
+}
+
+.item-regra[open] .cabecalho-regra {
+    border-color: var(--vinho);
+}
+
+.cabecalho-regra h3 {
+    flex: 1;
+
+    color: var(--grafite);
+
+    font-size: 19px;
+    font-weight: 700;
+}
+
+
+/* =================================
+   ÍCONES
+================================= */
+
+.icone-regra {
+    width: 48px;
+    min-width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(139, 38, 53, 0.10);
+
+    border-radius: 10px;
+
+    color: var(--vinho);
+}
+
+.icone-regra svg {
+    width: 27px;
+    height: 27px;
+}
+
+.simbolo {
+    color: var(--vinho);
+    font-size: 27px;
+    font-weight: 500;
+}
+
+.simbolo::before {
+    content: "+";
+}
+
+.item-regra[open] .simbolo::before {
+    content: "−";
+}
+
+
+/* =================================
+   CONTEÚDO EXPANSÍVEL
+================================= */
+
+.conteudo-regra {
+    margin-top: 8px;
+
+    padding: 25px 28px;
+
+    background-color: var(--cinza-claro);
+
+    border-left: 5px solid var(--vinho);
+    border-radius: 12px;
+
+    color: var(--grafite);
+
+    animation: aparecer 0.25s ease;
+}
+
+.conteudo-regra h4 {
+    font-size: 21px;
+    font-weight: 700;
+
+    color: var(--vinho);
+
+    margin-bottom: 18px;
+}
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =================================
+   LISTAS INTERNAS
+================================= */
+
+.regra-linha {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #BFC3BC;
+}
+
+.regra-linha:last-child {
+    border-bottom: none;
+}
+
+.numero-regra {
+    width: 32px;
+    min-width: 32px;
+    height: 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: rgba(139, 38, 53, 0.10);
+
+    border-radius: 7px;
+
+    color: var(--vinho);
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.texto-regra {
+    flex: 1;
+
+    color: var(--grafite);
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.nome-regra {
+    flex: 1;
+
+    color: var(--grafite);
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.valor-regra {
+    max-width: 48%;
+
+    color: var(--vinho);
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+
+    text-align: right;
+}
+
+.nota-regra {
+    margin-top: 18px;
+    padding-top: 15px;
+
+    border-top: 1px solid #BFC3BC;
+
+    color: #444444;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   REGULAMENTO OFICIAL
+================================= */
+
+.regulamento {
+    margin-top: 30px;
+    padding: 25px;
+
+    background-color: var(--cinza-claro);
+
+    border-radius: 12px;
+
+    color: var(--grafite);
+}
+
+.regulamento-titulo {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.regulamento h3 {
+    font-size: 19px;
+    margin-bottom: 7px;
+}
+
+.regulamento p {
+    font-size: 15px;
+    color: #444444;
+    line-height: 1.5;
+}
+
+.botao-regulamento {
+    display: block;
+
+    margin-top: 22px;
+    padding: 15px;
+
+    background-color: var(--vinho);
+
+    border-radius: 8px;
+
+    color: var(--branco);
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.25s;
+}
+
+.botao-regulamento:hover {
+    background-color: var(--vinho-escuro);
+}
+
+.observacao {
+    margin-top: 25px;
+
+    color: #C6CAC5;
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   RODAPÉ
+================================= */
+
+.rodape {
+    padding: 25px;
+
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+    text-align: center;
+
+    color: #C6CAC5;
+
+    font-size: 13px;
+}
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 900px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .cabecalho-regra {
+        padding: 16px 20px;
+    }
+
+    .conteudo-regra {
+        padding: 22px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .navbar {
+        min-height: 85px;
+        padding: 0 5%;
+    }
+
+    .navbar-titulo h1 {
+        font-size: 18px;
+    }
+
+    .navbar-titulo span {
+        font-size: 12px;
+    }
+
+    .voltar {
+        font-size: 13px;
+        padding: 8px;
+        gap: 5px;
+    }
+
+    .voltar span {
+        font-size: 20px;
+    }
+
+    .container {
+        width: 90%;
+        padding: 35px 0 45px;
+    }
+
+    .selecao-modalidade {
+        margin: 15px 0 40px;
+    }
+
+    .botoes-modalidade {
+        gap: 12px;
+    }
+
+    .modalidade {
+        width: 50%;
+        height: 60px;
+        font-size: 16px;
+    }
+
+    .titulo-secao h2 {
+        font-size: 23px;
+    }
+
+    .titulo-secao p {
+        font-size: 14px;
+    }
+
+    .titulo-secao span {
+        font-size: 12px;
+    }
+
+    .cabecalho-regra {
+        min-height: 72px;
+        padding: 14px;
+        gap: 12px;
+    }
+
+    .cabecalho-regra h3 {
+        font-size: 16px;
+    }
+
+    .icone-regra {
+        width: 40px;
+        min-width: 40px;
+        height: 40px;
+    }
+
+    .icone-regra svg {
+        width: 23px;
+        height: 23px;
+    }
+
+    .conteudo-regra {
+        padding: 18px;
+    }
+
+    .conteudo-regra h4 {
+        font-size: 19px;
+    }
+
+    .texto-regra,
+    .nome-regra,
+    .valor-regra {
+        font-size: 14px;
+    }
+
+    .regra-linha {
+        gap: 10px;
+    }
+
+    .simbolo {
+        font-size: 23px;
+    }
+
+    .regulamento {
+        padding: 18px;
+    }
+
+    .regulamento h3 {
+        font-size: 16px;
+    }
+
+    .regulamento p {
+        font-size: 13px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+}
+
+#botao-voltar button {
+    background-color: #E0E2DB;
+    color: #8B2635;
+ 
+    border: none;
+    border-radius: 6px;
+ 
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+ 
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+#botao-voltar button:hover{
+ 
+    background-color: #2E3532;
+    color: #E0E2DB;
+}

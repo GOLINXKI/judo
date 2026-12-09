@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grappling space menu</title>
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <nav>
+        <h2>Grappling Space</h2>
+ 
+        <button onclick="irPara('inicio')">Começar</button>
+ 
+        <button onclick="irPara('apresentacao')">Apresentação</button>
+ 
+        <button onclick="irPara('sobre')">Sobre nós</button>
+    </nav>
+    <div class="apresentação" id="inicio">
+ 
+        <h1>Grappling Space</h1>
+ 
+        <h2>Seu espaço para evoluir no tatame.</h2>
+ 
+        <p>Uma plataforma criada para atletas e praticantes de Judô e Jiu-Jitsu
+            que desejam aprimorar seus conhecimentos e desenvolver suas
+            habilidades nas artes marciais.</p>
+ 
+        <p>Explore um catálogo de técnicas organizadas por graduação, faixa etária,
+            fundamentos e regras, para ampliar seu repertório e seus conhecimentos
+            sobre as modalidades.</p>
+ 
+        <a href="../area_atleta/area_luta.html"><button>Começar agora</button></a>
+ 
+    </div>
+    <div class="apresentação_site" id="apresentacao">
+        <h1>Por que criamos esse site?</h1>
+ 
+        <p>Criamos esse site para que atletas e praticantes de artes marciais,
+            especialmente Jiu-Jitsu e Judô, possam evoluir de diversas formas
+            em seus respectivos esportes.</p>
+ 
+        <p>Nossa plataforma busca proporcionar um ambiente de aprendizado
+            acessível e organizado, no qual os atletas possam conhecer
+            novas técnicas de acordo com sua graduação e faixa etária,
+            além de aprimorar seus conhecimentos sobre os fundamentos
+            e as regras de cada modalidade.</p>
+ 
+        <p>Acreditamos que o desenvolvimento de um atleta vai muito além da
+            prática dentro do tatame. É importante compreender os movimentos,
+            conhecer diferentes estratégias, estudar as regras e entender os
+            princípios que fazem parte das artes marciais.</p>
+ 
+        <p>Por isso, nosso objetivo é reunir conhecimentos e conteúdos que
+            possam auxiliar tanto iniciantes quanto praticantes mais experientes
+            em sua jornada esportiva, incentivando o aprendizado contínuo,
+            a disciplina e a evolução dentro e fora do tatame.</p>
+ 
+    </div>
+ 
+    <div class="apresentação_nossa" id="sobre">
+        <h1>Quem somos nós?</h1>
+       
+        <p>Somos três estudantes que estão concluindo o curso de Programador Web
+            no Senac e o Ensino Médio. Além do interesse pela tecnologia,
+            compartilhamos a paixão pelas artes marciais. Murilo (à esquerda)
+            é admirador dessas modalidades, Gustavo (ao centro) pratica Jiu-Jitsu
+            e Miguel (à direita) pratica Judô. Juntos, unimos nossos conhecimentos
+            e interesses para desenvolver o Grappling Space.</p><br>
+        <img src="Imagem 15 gerada.png">
+    </div>
+ 
+        <script>
+            function irPara(secao) {
+                document.getElementById(secao).scrollIntoView({
+                    behavior: "smooth"
+                });
+            }
+        </script>
+</body>
+</html>
+ 

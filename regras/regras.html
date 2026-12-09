@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grappling Space | Regras</title>
+
+    <link rel="stylesheet" href="regras.css">
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="navbar">
+
+        <div class="navbar-logo">
+
+            <div class="navbar-titulo">
+
+                <h1>Grappling Space</h1>
+                <span>Regras e regulamentos</span>
+
+            </div>
+
+        </div>
+
+        <a href="area_luta.html" class="voltar" id="botao-voltar">
+            <button>            <span>←</span>
+            Área de Luta</button>
+
+
+        </a>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="container">
+
+        <!-- SELEÇÃO DE MODALIDADE -->
+
+        <section class="selecao-modalidade">
+
+            <div class="botoes-modalidade">
+
+                <button
+                    class="modalidade ativa"
+                    id="jiu-jitsu"
+                    onclick="selecionarModalidade('jiu-jitsu')"
+                    aria-pressed="true">
+
+                    Jiu-Jitsu
+
+                </button>
+
+                <button
+                    class="modalidade"
+                    id="judo"
+                    onclick="selecionarModalidade('judo')"
+                    aria-pressed="false">
+
+                    Judô
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TÍTULO -->
+
+        <section class="titulo-secao">
+
+            <h2 id="titulo-regras">
+
+                Regras do Jiu-Jitsu
+
+            </h2>
+
+            <p>
+
+                Conheça as regras e os regulamentos da modalidade.
+
+            </p>
+
+            <span id="federacao">
+
+                Regulamento de referência: IBJJF
+
+            </span>
+
+        </section>
+
+
+        <!-- LISTA DE REGRAS -->
+
+        <section
+            class="lista-regras"
+            id="lista-regras">
+
+        </section>
+
+
+        <!-- REGULAMENTO OFICIAL -->
+
+        <section class="regulamento">
+
+            <div class="regulamento-titulo">
+
+                <div class="icone-regra">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+
+                        <path d="M7 3h10l3 3v15H4V3z"/>
+                        <path d="M8 9h8"/>
+                        <path d="M8 13h8"/>
+                        <path d="M8 17h5"/>
+
+                    </svg>
+
+                </div>
+
+                <div>
+
+                    <h3>Regulamento oficial</h3>
+
+                    <p>
+
+                        Consulte as regras completas da federação.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <a
+                href="https://ibjjf.com/books-videos"
+                target="_blank"
+                rel="noopener noreferrer"
+                id="link-regulamento"
+                class="botao-regulamento">
+
+                Consultar regulamento ↗
+
+            </a>
+
+        </section>
+
+
+        <p class="observacao">
+
+            As regras apresentadas são resumos educativos.
+            Os regulamentos podem variar conforme a idade,
+            graduação e competição. Pratique sempre com
+            orientação de um professor qualificado.
+
+        </p>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer class="rodape">
+
+        Grappling Space | Regras e regulamentos
+
+    </footer>
+
+
+    <script src="regras.js"></script>
+
+</body>
+
+</html>

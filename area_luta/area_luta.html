@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grappling Space | Área de Luta</title>
+
+    <link rel="stylesheet" href="area_luta.css">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="navbar">
+
+        <div class="navbar-logo">
+
+            <div class="navbar-titulo">
+                <h1>Grappling Space</h1>
+                <span>Área de Luta</span>
+            </div>
+
+        </div>
+
+        <a href="../menu/menu.html" class="inicio">
+            <button>Início</button>
+        </a>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="container">
+
+        <!-- SELEÇÃO DE MODALIDADE -->
+        <section class="selecao-modalidade">
+
+            <div class="botoes-modalidade">
+
+                <button
+                    class="modalidade ativa"
+                    id="jiu-jitsu"
+                    onclick="selecionarModalidade('jiu-jitsu')"
+                    aria-pressed="true">
+
+                    <span class="icone-modalidade"></span>
+                    <span>Jiu-Jitsuㅤ</span>
+
+                </button>
+
+
+                <button
+                    class="modalidade"
+                    id="judo"
+                    onclick="selecionarModalidade('judo')"
+                    aria-pressed="false">
+
+                    <span class="icone-modalidade"></span>
+                    <span>Judôㅤ</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- OPÇÕES DE CONTEÚDO -->
+        <section class="secao-conteudos">
+
+            <div class="titulo-secao">
+                <h3>Explore o conteúdo</h3>
+                <p>Escolha uma categoria para começar.</p>
+            </div>
+
+
+            <div class="conteudos">
+
+                <!-- TÉCNICAS POR FAIXA -->
+                <button
+                    class="card-conteudo"
+                    onclick="abrirAba('tecnicas-faixa')">
+
+                    <div class="icone-conteudo">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+
+                            <path d="M4 7h16"></path>
+                            <path d="M4 12h16"></path>
+                            <path d="M4 17h16"></path>
+                            <path d="M8 4v16"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="informacoes">
+
+                        <h4>Técnicas por Faixa</h4>
+
+                        <p>
+                            Descubra técnicas organizadas por graduação.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                </button>
+
+
+                <!-- TÉCNICAS GERAIS -->
+                <button
+                    class="card-conteudo"
+                    onclick="abrirAba('tecnicas-gerais')">
+
+                    <div class="icone-conteudo">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+
+                            <circle cx="10.5" cy="10.5" r="6.5"></circle>
+                            <path d="m16 16 5 5"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="informacoes">
+
+                        <h4>Técnicas Gerais</h4>
+
+                        <p>
+                            Explore e encontre diferentes técnicas.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                </button>
+
+
+                <!-- FUNDAMENTOS -->
+                <a
+                    class="card-conteudo"
+                    href="fundamentos.html?modalidade=jiu-jitsu"
+                    style="text-decoration: none;"
+                    onclick="this.href = 'fundamentos.html?modalidade=' + (document.getElementById('judo').classList.contains('ativa') ? 'judo' : 'jiu-jitsu')">
+
+                    <div class="icone-conteudo">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+
+                            <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"></path>
+                            <path d="M4 17.5A2.5 2.5 0 0 1 6.5 15H20"></path>
+                            <path d="M8 7h8"></path>
+                            <path d="M8 10h6"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="informacoes">
+
+                        <h4>Fundamentos</h4>
+
+                        <p>
+                            Aprenda os princípios essenciais da luta.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                </a>
+
+
+                <!-- REGRAS -->
+                <button
+                    class="card-conteudo"
+                    onclick="abrirAba('regras')">
+
+                    <div class="icone-conteudo">
+
+                        <svg viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.8"
+                            stroke-linecap="round"
+                            stroke-linejoin="round">
+
+                            <path d="M7 3h10l3 3v15H4V3z"></path>
+                            <path d="M8 9h8"></path>
+                            <path d="M8 13h8"></path>
+                            <path d="M8 17h5"></path>
+
+                        </svg>
+
+                    </div>
+
+                    <div class="informacoes">
+
+                        <h4>Regras</h4>
+
+                        <p>
+                            Conheça as regras e regulamentos da modalidade.
+                        </p>
+
+                    </div>
+
+                    <span class="seta">→</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="area_luta.js"></script>
+
+</body>
+</html>

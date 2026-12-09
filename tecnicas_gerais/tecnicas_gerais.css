@@ -1,0 +1,1001 @@
+
+/* ==========================================
+   GRAPPLING SPACE - TÉCNICAS GERAIS
+   Identidade visual da Área de Luta
+========================================== */
+
+/* =================================
+   1. CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --vinho: #8B2635;
+    --vinho-escuro: #681B28;
+    --grafite: #2E3532;
+    --grafite-claro: #39413D;
+    --fundo: #202522;
+    --cinza-claro: #E0E2DB;
+    --branco: #FFFFFF;
+    --texto-secundario: #AFAFAF;
+    --borda: #48514B;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--grafite);
+    color: var(--branco);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select {
+    font-family: inherit;
+}
+
+/* =================================
+   2. NAVBAR
+================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 105px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 7%;
+
+    background-color: var(--vinho);
+    border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.navbar-logo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-marca {
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid rgba(255,255,255,0.8);
+    border-radius: 10px;
+
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.navbar-titulo {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.navbar-titulo h1 {
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.navbar-titulo span {
+    font-size: 14px;
+    color: rgba(255,255,255,0.75);
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+}
+
+.voltar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 16px;
+
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 16px;
+
+    border-radius: 8px;
+    transition: 0.25s;
+}
+
+.voltar:hover {
+    background-color: rgba(0,0,0,0.15);
+}
+
+/* =================================
+   3. CONTEÚDO PRINCIPAL
+================================= */
+
+.container {
+    width: 88%;
+    max-width: 1350px;
+
+    margin: 0 auto;
+    padding: 60px 0 85px;
+}
+
+/* =================================
+   4. APRESENTAÇÃO
+================================= */
+
+.apresentacao {
+    margin-bottom: 35px;
+}
+
+.titulo-pagina {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.etiqueta {
+    display: inline-block;
+
+    margin-bottom: 14px;
+    padding: 7px 12px;
+
+    background-color: rgba(139,38,53,0.18);
+    border: 1px solid rgba(139,38,53,0.5);
+    border-radius: 5px;
+
+    color: #E8AAB2;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+#titulo-modalidade {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+#descricao-modalidade {
+    max-width: 700px;
+
+    color: var(--texto-secundario);
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* =================================
+   5. SELETOR DE MODALIDADE
+================================= */
+/* =================================
+   5. SELETOR DE MODALIDADE
+================================= */
+
+.seletor-modalidade {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+
+    margin: 45px 0 55px;
+}
+
+.botao-modalidade {
+    width: 280px;
+    height: 70px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: transparent;
+    border: 1px solid var(--branco);
+    border-radius: 12px;
+
+    color: var(--branco);
+    font-size: 19px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+/* Efeito ao passar o mouse */
+.botao-modalidade:hover {
+    border-color: var(--vinho);
+    background-color: rgba(139, 38, 53, 0.15);
+}
+
+/* Botão selecionado + efeito de luz */
+.botao-modalidade.ativo {
+    background-color: var(--vinho);
+    border-color: var(--vinho);
+    color: var(--branco);
+
+    box-shadow: 0 5px 18px rgba(255, 255, 255, 0.15);
+}
+
+/* Acessibilidade */
+.botao-modalidade:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid var(--cinza-claro);
+    outline-offset: 3px;
+}
+/* =================================
+   6. PESQUISA
+================================= */
+
+.secao-pesquisa {
+    margin-bottom: 55px;
+}
+
+.campo-pesquisa {
+    position: relative;
+    width: 100%;
+}
+
+.icone-pesquisa {
+    position: absolute;
+    left: 19px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    color: var(--vinho);
+    font-size: 28px;
+    pointer-events: none;
+}
+
+#pesquisa {
+    width: 100%;
+    height: 58px;
+
+    padding: 0 20px 0 55px;
+
+    background-color: var(--cinza-claro);
+    border: 2px solid transparent;
+    border-radius: 10px;
+
+    color: var(--grafite);
+    font-size: 15px;
+
+    outline: none;
+    transition: 0.25s;
+}
+
+#pesquisa::placeholder {
+    color: #666;
+}
+
+#pesquisa:focus {
+    border-color: var(--vinho);
+    box-shadow: 0 0 0 3px rgba(139,38,53,0.18);
+}
+
+/* =================================
+   7. FILTROS
+================================= */
+
+.filtros {
+    display: flex;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    margin-top: 22px;
+}
+
+.filtro-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filtro-grupo label {
+    color: var(--cinza-claro);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+#filtro-posicao,
+#filtro-tipo {
+    min-width: 220px;
+    height: 45px;
+
+    padding: 0 14px;
+
+    background-color: var(--cinza-claro);
+    border: 1px solid transparent;
+    border-radius: 8px;
+
+    color: var(--grafite);
+    font-size: 14px;
+
+    cursor: pointer;
+    outline: none;
+}
+
+#filtro-posicao:focus,
+#filtro-tipo:focus {
+    border-color: var(--vinho);
+}
+
+.limpar-filtros {
+    height: 45px;
+    padding: 0 20px;
+
+    background-color: transparent;
+    border: 1px solid var(--vinho);
+    border-radius: 8px;
+
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.limpar-filtros:hover {
+    background-color: var(--vinho);
+}
+
+/* =================================
+   8. TÍTULOS DAS SEÇÕES
+================================= */
+
+.titulo-secao {
+    margin-bottom: 25px;
+}
+
+.titulo-secao h3 {
+    margin-bottom: 9px;
+
+    color: var(--branco);
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.titulo-secao p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+/* =================================
+   9. RESULTADOS
+================================= */
+
+.secao-resultados {
+    margin-bottom: 55px;
+}
+
+#quantidade-resultados {
+    margin-top: 8px;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.resultados {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* =================================
+   10. CARDS DE TÉCNICAS
+================================= */
+
+.card-tecnica {
+    width: 100%;
+    min-height: 230px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 25px;
+
+    background-color: var(--cinza-claro);
+    border: 1px solid transparent;
+    border-radius: 14px;
+
+    color: var(--grafite);
+    text-align: left;
+
+    cursor: pointer;
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
+
+.card-tecnica:hover {
+    transform: translateY(-5px);
+
+    background-color: var(--branco);
+    border-color: var(--vinho);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card-tecnica h4 {
+    margin: 13px 0 10px;
+
+    color: var(--grafite);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.card-tecnica p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card-categoria {
+    display: inline-block;
+    width: fit-content;
+
+    padding: 7px 11px;
+
+    background-color: rgba(139,38,53,0.12);
+    border-radius: 6px;
+
+    color: var(--vinho);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.card-posicao-nome {
+    margin-top: 13px;
+
+    color: #777;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.card-link {
+    margin-top: auto;
+    padding-top: 18px;
+
+    color: var(--vinho);
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.2s;
+}
+
+.card-tecnica:hover .card-link,
+.card-posicao:hover .card-link,
+.card-conceito:hover .card-link {
+    transform: translateX(4px);
+}
+
+/* =================================
+   11. GRID DE POSIÇÕES E CONCEITOS
+================================= */
+
+.secao-posicoes,
+.secao-conceitos {
+    margin-bottom: 60px;
+}
+
+.grid-posicoes,
+.grid-conceitos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* =================================
+   12. CARDS DE POSIÇÕES E CONCEITOS
+================================= */
+
+.card-posicao,
+.card-conceito {
+    width: 100%;
+    min-height: 190px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 23px;
+
+    background-color: var(--cinza-claro);
+    border: 1px solid transparent;
+    border-radius: 14px;
+
+    color: var(--grafite);
+    text-align: left;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.card-posicao:hover,
+.card-conceito:hover {
+    transform: translateY(-5px);
+
+    background-color: var(--branco);
+    border-color: var(--vinho);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.card-posicao h4,
+.card-conceito h4 {
+    margin: 13px 0 10px;
+
+    color: var(--grafite);
+    font-size: 19px;
+}
+
+.card-posicao p,
+.card-conceito p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.card-posicao .card-link,
+.card-conceito .card-link {
+    margin-top: auto;
+}
+
+/* =================================
+   13. DETALHES
+================================= */
+
+.secao-detalhes {
+    margin-top: 25px;
+}
+
+.botao-voltar {
+    min-height: 46px;
+    padding: 0 20px;
+    margin-bottom: 25px;
+
+    background-color: var(--vinho);
+    border: 1px solid var(--vinho);
+    border-radius: 8px;
+
+    color: var(--branco);
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.botao-voltar:hover {
+    background-color: var(--vinho-escuro);
+    border-color: var(--vinho-escuro);
+    transform: translateY(-2px);
+}
+
+#conteudo-detalhes {
+    padding: 35px;
+
+    background-color: var(--grafite-claro);
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+}
+
+/* =================================
+   14. CABEÇALHO DOS DETALHES
+================================= */
+
+.detalhes-cabecalho {
+    padding-bottom: 28px;
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid var(--borda);
+}
+
+.detalhes-cabecalho h2 {
+    margin: 16px 0 12px;
+
+    color: var(--branco);
+    font-size: 30px;
+}
+
+.detalhes-cabecalho p {
+    max-width: 850px;
+
+    color: #D0D4D0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =================================
+   15. GRUPOS DE INFORMAÇÕES
+================================= */
+
+.detalhes-grupo {
+    margin-bottom: 35px;
+}
+
+.detalhes-grupo h3 {
+    margin-bottom: 16px;
+
+    color: var(--branco);
+    font-size: 21px;
+}
+
+.detalhes-grupo > p {
+    color: #D0D4D0;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* =================================
+   16. LISTAS DE CONTEÚDO
+================================= */
+
+.lista-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    padding-left: 22px;
+}
+
+.lista-conteudo li {
+    padding-left: 5px;
+
+    color: #D0D4D0;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.lista-conteudo li::marker {
+    color: #D58B96;
+}
+
+/* =================================
+   17. TUTORIAL POR ETAPAS
+================================= */
+
+.lista-passos {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.passo-tutorial {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+
+    padding: 22px;
+
+    background-color: var(--grafite);
+    border: 1px solid var(--borda);
+    border-left: 4px solid var(--vinho);
+    border-radius: 10px;
+}
+
+.numero-passo {
+    width: 35px;
+    min-width: 35px;
+    height: 35px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: var(--vinho);
+    border-radius: 50%;
+
+    color: var(--branco);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.conteudo-passo h4 {
+    margin: 5px 0 10px;
+
+    color: var(--branco);
+    font-size: 17px;
+}
+
+.conteudo-passo p {
+    color: #C6CCC7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =================================
+   18. CARDS DENTRO DOS DETALHES
+================================= */
+
+.detalhes-grupo .grid-conceitos,
+.detalhes-grupo .resultados {
+    margin-top: 15px;
+}
+
+.detalhes-grupo .card-conceito,
+.detalhes-grupo .card-tecnica {
+    min-height: 160px;
+}
+
+/* =================================
+   19. RESULTADOS VAZIOS
+================================= */
+
+.sem-resultados {
+    grid-column: 1 / -1;
+
+    padding: 40px 25px;
+
+    background-color: var(--grafite-claro);
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.sem-resultados h3 {
+    margin-bottom: 10px;
+
+    color: var(--branco);
+    font-size: 20px;
+}
+
+.sem-resultados p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* =================================
+   20. RODAPÉ
+================================= */
+
+.rodape {
+    width: 100%;
+    padding: 25px 7%;
+
+    background-color: #252B28;
+    border-top: 1px solid var(--borda);
+
+    text-align: center;
+}
+
+.rodape p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+}
+
+/* =================================
+   21. ELEMENTOS OCULTOS
+================================= */
+
+[hidden] {
+    display: none !important;
+}
+
+/* =================================
+   22. RESPONSIVIDADE - TABLETS
+================================= */
+
+@media (max-width: 1000px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .resultados,
+    .grid-posicoes,
+    .grid-conceitos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .card-tecnica,
+    .card-posicao,
+    .card-conceito {
+        padding: 21px;
+    }
+}
+
+/* =================================
+   23. RESPONSIVIDADE - CELULARES
+================================= */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        min-height: 85px;
+        padding: 0 5%;
+    }
+
+    .navbar-logo {
+        gap: 10px;
+    }
+
+    .logo-marca {
+        width: 40px;
+        height: 40px;
+        font-size: 14px;
+    }
+
+    .navbar-titulo h1 {
+        font-size: 18px;
+    }
+
+    .navbar-titulo span {
+        font-size: 12px;
+    }
+
+    .voltar {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    .container {
+        width: 90%;
+        padding: 40px 0 55px;
+    }
+
+    .apresentacao {
+        margin-bottom: 25px;
+    }
+
+    #titulo-modalidade {
+        font-size: 27px;
+    }
+
+    #descricao-modalidade {
+        font-size: 14px;
+    }
+
+    .seletor-modalidade {
+        gap: 12px;
+        margin: 30px 0 40px;
+    }
+
+    .botao-modalidade {
+        width: 50%;
+        height: 60px;
+        font-size: 16px;
+    }
+
+    .secao-pesquisa {
+        margin-bottom: 40px;
+    }
+
+    #pesquisa {
+        height: 53px;
+        font-size: 13px;
+    }
+
+    .filtros {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .filtro-grupo {
+        width: 100%;
+    }
+
+    #filtro-posicao,
+    #filtro-tipo,
+    .limpar-filtros {
+        width: 100%;
+    }
+
+    .titulo-secao h3 {
+        font-size: 21px;
+    }
+
+    .titulo-secao p {
+        font-size: 13px;
+    }
+
+    .resultados,
+    .grid-posicoes,
+    .grid-conceitos {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .card-tecnica,
+    .card-posicao,
+    .card-conceito {
+        min-height: 155px;
+        padding: 20px;
+    }
+
+    .card-tecnica h4,
+    .card-posicao h4,
+    .card-conceito h4 {
+        font-size: 18px;
+    }
+
+    #conteudo-detalhes {
+        padding: 20px;
+    }
+
+    .detalhes-cabecalho h2 {
+        font-size: 25px;
+    }
+
+    .detalhes-grupo h3 {
+        font-size: 19px;
+    }
+
+    .detalhes-cabecalho p,
+    .detalhes-grupo > p {
+        font-size: 14px;
+    }
+
+    .passo-tutorial {
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .numero-passo {
+        width: 30px;
+        min-width: 30px;
+        height: 30px;
+        font-size: 13px;
+    }
+
+    .conteudo-passo h4 {
+        font-size: 15px;
+    }
+
+    .conteudo-passo p {
+        font-size: 13px;
+    }
+
+    .botao-voltar {
+        width: 100%;
+    }
+
+    .rodape {
+        padding: 22px 5%;
+    }
+}
+
+#botao-voltar button {
+    background-color: #E0E2DB;
+    color: #8B2635;
+ 
+    border: none;
+    border-radius: 6px;
+ 
+    padding: 18px 28px;
+    font-size: 16px;
+    font-weight: bold;
+ 
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+#botao-voltar button:hover{
+ 
+    background-color: #2E3532;
+    color: #E0E2DB;
+}

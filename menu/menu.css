@@ -1,0 +1,249 @@
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+ 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #E0E2DB;
+    color: #2E3532;
+    padding-top: 80px;
+}
+ 
+/* =====================================
+   MENU DE NAVEGAÇÃO
+===================================== */
+ 
+nav {
+    width: 100%;
+    height: 80px;
+    background-color: #8B2635;
+ 
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+ 
+    padding: 0 8%;
+ 
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+ 
+nav h2 {
+    color: #E0E2DB;
+    font-size: 26px;
+    font-weight: bold;
+    margin-right: auto;
+}
+ 
+nav button {
+    background-color: #E0E2DB;
+    color: #8B2635;
+ 
+    border: none;
+    border-radius: 6px;
+ 
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+ 
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+nav button:hover {
+    background-color: #2E3532;
+    color: #E0E2DB;
+}
+ 
+html {
+    scroll-behavior: smooth;
+}
+ 
+.apresentação,
+.apresentação_site,
+.apresentação_nossa {
+    scroll-margin-top: 80px;
+}
+ 
+/* =====================================
+   APRESENTAÇÃO PRINCIPAL
+===================================== */
+ 
+.apresentação {
+    min-height: 550px;
+    background-color: #2E3532;
+    color: #E0E2DB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 12%;
+   
+}
+ 
+.apresentação h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+    color: rgb(211, 192, 193);
+}
+ 
+.apresentação h2 {
+    font-size: 25px;
+    color: #dfe2d6;
+    margin-bottom: 25px;
+}
+ 
+.apresentação p {
+    font-size: 17px;
+    line-height: 1.7;
+ 
+    max-width: 650px;
+    margin-bottom: 15px;
+ 
+    color: #E0E2DB;
+}
+ 
+.apresentação button {
+    background-color: #8B2635;
+    color: #E0E2DB;
+ 
+    border: 2px solid #8B2635;
+    border-radius: 6px;
+ 
+    padding: 15px 35px;
+    margin-top: 20px;
+ 
+    font-size: 17px;
+    font-weight: bold;
+ 
+    cursor: pointer;
+    transition: 0.3s;
+}
+ 
+.apresentação button:hover {
+    background-color: transparent;
+    border-color: #E0E2DB;
+}
+ 
+/* =====================================
+   QUEM SOMOS
+===================================== */
+ 
+body>div:last-of-type {
+    padding: 80px 12%;
+    text-align: center;
+    background-color: #E0E2DB;
+}
+ 
+body>div:last-of-type h1 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    color: #8B2635;
+}
+ 
+body>div:last-of-type p {
+    max-width: 750px;
+    margin: auto;
+ 
+    font-size: 18px;
+    line-height: 1.8;
+    color: #2E3532;
+}
+ 
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+ 
+@media (max-width: 600px) {
+ 
+    nav {
+        padding: 0 5%;
+    }
+ 
+    nav h2 {
+        font-size: 21px;
+    }
+ 
+    .apresentação {
+        padding: 60px 7%;
+    }
+ 
+    .apresentação h1 {
+        font-size: 38px;
+    }
+ 
+    .apresentação h2 {
+        font-size: 21px;
+    }
+ 
+    .apresentação p {
+        font-size: 15px;
+    }
+ 
+    body>div:last-of-type {
+        padding: 60px 7%;
+    }
+}
+ 
+/* SEÇÃO: POR QUE CRIAMOS ESSE SITE? */
+ 
+.apresentação_site {
+    background-color: #E0E2DB;
+    color: #2E3532;
+    min-height: 500px;
+    padding: 80px 12%;
+    text-align: center;
+ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+ 
+.apresentação_site h1 {
+    color: #8B2635;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+ 
+.apresentação_site p {
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 900px;
+    text-align: center;
+}
+ 
+/* RESPONSIVIDADE */
+ 
+@media (max-width: 600px) {
+    .apresentação_site {
+        padding: 50px 8%;
+    }
+ 
+    .apresentação_site h1 {
+        font-size: 28px;
+    }
+ 
+    .apresentação_site p {
+        font-size: 16px;
+    }
+}
+ 
+#comecar  {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: inherit;
+}
+ 

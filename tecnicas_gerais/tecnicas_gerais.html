@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grappling Space | Técnicas Gerais</title>
+    <link rel="stylesheet" href="tecnicas_gerais.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="navbar-logo">
+            <div class="navbar-titulo">
+                <h1>Grappling Space</h1>
+                <span>Técnicas Gerais</span>
+            </div>
+        </div>
+
+        <div class="navbar-links">
+            <a href="area_luta.html" class="voltar" id="botao-voltar">
+            <button>            <span>←</span>
+            Área de Luta</button>
+
+
+        </a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="apresentacao">
+            <div class="titulo-pagina">
+                <span class="etiqueta">BIBLIOTECA DE CONHECIMENTO</span>
+                <h2 id="titulo-modalidade">Técnicas Gerais</h2>
+                <p id="descricao-modalidade">
+                    Explore posições, técnicas e conceitos fundamentais.
+                </p>
+            </div>
+        </section>
+
+        <section class="seletor-modalidade">
+            <button class="botao-modalidade ativo" id="botao-jiu" data-modalidade="jiu-jitsu">
+                Jiu-Jitsu
+            </button>
+            <button class="botao-modalidade" id="botao-judo" data-modalidade="judo">
+                Judô
+            </button>
+        </section>
+
+        <section class="secao-pesquisa">
+            <div class="campo-pesquisa">
+                <span class="icone-pesquisa">⌕</span>
+                <input
+                    type="text"
+                    id="pesquisa"
+                    placeholder="Pesquise uma posição, técnica ou conceito..."
+                    autocomplete="off"
+                >
+            </div>
+
+            <div class="filtros">
+                <div class="filtro-grupo">
+                    <label for="filtro-posicao">Posição</label>
+                    <select id="filtro-posicao">
+                        <option value="">Todas as posições</option>
+                    </select>
+                </div>
+
+                <div class="filtro-grupo">
+                    <label for="filtro-tipo">Tipo de técnica</label>
+                    <select id="filtro-tipo">
+                        <option value="">Todos os tipos</option>
+                    </select>
+                </div>
+
+                <button type="button" class="limpar-filtros" id="limpar-filtros">
+                    Limpar filtros
+                </button>
+            </div>
+        </section>
+
+        <section class="secao-resultados" id="secao-resultados" hidden>
+            <div class="titulo-secao">
+                <h3>Resultados da pesquisa</h3>
+                <p id="quantidade-resultados"></p>
+            </div>
+            <div class="resultados" id="resultados"></div>
+        </section>
+
+        <section class="secao-posicoes" id="secao-posicoes">
+            <div class="titulo-secao">
+                <h3 id="titulo-posicoes">Explore as posições</h3>
+                <p id="descricao-posicoes">
+                    Escolha uma posição para conhecer suas variações, técnicas e conceitos.
+                </p>
+            </div>
+            <div class="grid-posicoes" id="grid-posicoes"></div>
+        </section>
+
+        <section class="secao-conceitos" id="secao-conceitos">
+            <div class="titulo-secao">
+                <h3>Conceitos fundamentais</h3>
+                <p id="descricao-conceitos">
+                    Entenda os princípios fundamentais da modalidade.
+                </p>
+            </div>
+            <div class="grid-conceitos" id="grid-conceitos"></div>
+        </section>
+
+        <section class="secao-detalhes" id="secao-detalhes" hidden>
+            <button type="button" class="botao-voltar" id="botao-voltar">
+                ← Voltar para Técnicas Gerais
+            </button>
+            <div id="conteudo-detalhes"></div>
+        </section>
+
+    </main>
+
+    <footer class="rodape">
+        <p>Grappling Space | Área de Luta</p>
+    </footer>
+
+    <script src="tecnicas_gerais.js"></script>
+</body>
+</html>
